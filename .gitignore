@@ -1,0 +1,11 @@
+.env
+__pycache__/
+*.log
+
+# Ignorar Excel
+*.xlsx
+*.xls
+*.csv
+
+# Ignorar temporales de Excel (los que empiezan por ~$)
+~$*.xlsx
